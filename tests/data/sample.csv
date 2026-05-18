@@ -1,0 +1,4 @@
+prompt,negative_prompt,seed,cfg,steps
+"A cat in the garden","lowres, bad anatomy",42,7.5,20
+"A dog on the beach","blurry, watermark",100,8.0,25
+"A bird in the sky","ugly, deformed",200,7.0,30

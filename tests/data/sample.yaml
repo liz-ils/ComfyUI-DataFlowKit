@@ -1,0 +1,15 @@
+- prompt: "A cat in the garden"
+  negative_prompt: "lowres, bad anatomy"
+  seed: 42
+  cfg: 7.5
+  steps: 20
+- prompt: "A dog on the beach"
+  negative_prompt: "blurry, watermark"
+  seed: 100
+  cfg: 8.0
+  steps: 25
+- prompt: "A bird in the sky"
+  negative_prompt: "ugly, deformed"
+  seed: 200
+  cfg: 7.0
+  steps: 30
