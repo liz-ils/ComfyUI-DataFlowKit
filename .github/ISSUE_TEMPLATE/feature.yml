@@ -1,0 +1,30 @@
+name: Feature Request
+description: Suggest a new feature or enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to suggest a feature!
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What would you like to see added?
+      placeholder: Describe the feature...
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Target Phase
+      description: Which phase does this belong to?
+      options:
+        - Phase 1: Parser + Loader
+        - Phase 2: Metadata Export/Import
+        - Phase 3: Dynamic Prompt + Adapter
+        - Phase 4: Registry + CI
+        - Future
+    validations:
+      required: false

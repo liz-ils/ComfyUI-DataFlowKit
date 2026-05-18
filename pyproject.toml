@@ -1,0 +1,26 @@
+[project]
+name = "ComfyUI-DataFlowKit"
+version = "0.1.0"
+description = "Unified batch parameter loader, metadata exporter/importer, and dynamic prompt engine for ComfyUI."
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6.0", "pydantic>=2.0", "piexif>=1.1"]
+
+[tool.comfy]
+PublisherId = "your_github_username"
+DisplayName = "DataFlowKit"
+Icon = "📦"
+NodeClassMappings = [
+  "DFK_BatchParameterLoader",
+  "DFK_MetadataExporter",
+  "DFK_MetadataImporter",
+  "DFK_DynamicPromptEngine",
+  "DFK_FormatAdapter"
+]
+Tags = ["batch", "csv", "json", "yaml", "metadata", "dynamic-prompt", "dataflow", "utility"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
